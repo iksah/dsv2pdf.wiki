@@ -25,7 +25,7 @@ answers = (variant *(delim variant) crlf count *(delim count)) / (comment *(crlf
 </div>
 <br>
 <p>
-	<em>Примеры файлов в root папке проекта: results.csv и common-results.csv. <strong>Эти файлы имеют расширение csv, но не соответствуют спецификации!</strong></em>
+	<em>Примеры файлов в root папке проекта: results.csv и common-results.csv. <br> <strong>Эти файлы имеют расширение csv, но не соответствуют спецификации csv файлов!</strong></em>
 </p>
 <ul> Здесь представлена общая структура файла с результатами ответов по предподавателям.
 	<li>crlf - символ новой строки (перевода каретки).</li>
