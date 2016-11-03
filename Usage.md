@@ -7,7 +7,8 @@
 
 После этого скрипт готов к работе. Скачайте папку interview2pdf или файлы interview2csv.py, csv2pdf.py и interview2pdf.py по отельности и сохраните их в одну папку.
 В WindowsShell перейдите в папку со скриптом interview2pdf.py и используйте команду следующего вида:
- python interview2pdf.py pathFrom pathTo [type [chartType] [comments]]]  , где 
+
+python interview2pdf.py pathFrom pathTo [type [chartType] [comments]]]  , где 
 * pathFrom - путь к файлу с результатами опроса (обязательный параметр)
 * pathTo - путь(имя) к файлу-отчету (с раширением .pdf) (обязательный параметр)
 * type = full|common - тип данных (полные - с полями "семестр", "направление" и т.д. или общие) (необязательный параметр)
