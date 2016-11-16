@@ -4,6 +4,13 @@
 * pillow - https://pillow.readthedocs.io/en/3.4.x/installation.html
 * ReportLab - http://www.reportlab.com/opensource/installation/
 
+Команды для установки необходимых пакетов через pip:
+* python -m pip install -U pip setuptools
+* python -m pip install matplotlib
+* pip install Pillow
+    - pillow не выпускает пакеты под linux. Скорее всего необходима будет вторая версия скрипта, использующая встроенные пакеты, сожержащие pillow.
+* pip install reportlab
+
 
 
 После этого скрипт готов к работе. Скачайте папку interview2pdf или файлы interview2csv.py, csv2pdf.py и interview2pdf.py по отельности и сохраните их в одну папку.
