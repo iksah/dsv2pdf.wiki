@@ -1,8 +1,10 @@
 Для использования данного скрипта (под Windows) необходимы:
 * Python 2.7.12 + Command-Line Tools
-* MatplotLib
-* pillow
-* ReportLab
+* MatplotLib - http://matplotlib.org/users/installing.html
+* pillow - https://pillow.readthedocs.io/en/3.4.x/installation.html
+* ReportLab - http://www.reportlab.com/opensource/installation/
+
+
 
 После этого скрипт готов к работе. Скачайте папку interview2pdf или файлы interview2csv.py, csv2pdf.py и interview2pdf.py по отельности и сохраните их в одну папку.
 В WindowsShell перейдите в папку со скриптом interview2pdf.py и используйте команду следующего вида:
