@@ -56,4 +56,4 @@ answers = (variant *(delim variant) crlf count *(delim count)) / (comment *(crlf
 <p>
 	<strong>Срок выполнения задания - 4 ноября 2016 г.</strong>
 </p>
-
+asd
